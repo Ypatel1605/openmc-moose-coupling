@@ -142,4 +142,4 @@ derived from the INL Virtual Test Bed KRUSTY Serpent model, distributed under LG
 
 ## Author
 
-Yug Patel, Ph.D. student in Nuclear Engineering, Texas A&M University
+Yug Patel, M.S. student in Nuclear Engineering, Texas A&M University
