@@ -6,3 +6,12 @@
 *.csv
 .jitcache/
 __pycache__/
+
+# the translated KRUSTY model is source, not output
+!openmc/krusty_vtb_adapter/model.xml
+*.log
+jobs/
+
+# local-only files
+tools/
+openmc/krusty_vtb_adapter/*.inp
